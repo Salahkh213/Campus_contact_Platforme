@@ -1,0 +1,475 @@
+[
+  {
+    "id": 1,
+    "domaine": "Sciences et Technologies",
+    "departement": "Électrotechnique",
+    "specialites": [
+      "Réseaux électriques",
+      "Machines électriques"
+    ],
+    "niveaux": {
+      "L1": [
+        "Mathématiques 1",
+        "Physique 1",
+        "Chimie 1",
+        "Programmation 1",
+        "Anglais technique"
+      ],
+      "L2": [
+        "Mathématiques 3",
+        "Électrotechnique fondamentale",
+        "Thermodynamique"
+      ]
+    }
+  },
+
+  {
+    "id": 2,
+    "domaine": "Sciences et Technologies",
+    "departement": "Génie Mécanique",
+    "specialites": [
+      "Construction mécanique",
+      "Énergétique",
+      "Fabrication mécanique et productique"
+    ],
+    "niveaux": {
+      "L1": [
+        "Mathématiques 1",
+        "Physique 1",
+        "Chimie 1",
+        "Programmation 1"
+      ],
+      "L2": [
+        "Mécanique rationnelle",
+        "Thermodynamique",
+        "Mathématiques 3"
+      ]
+    }
+  },
+
+  {
+    "id": 3,
+    "domaine": "Sciences et Technologies",
+    "departement": "Génie Civil",
+    "specialites": [
+      "Structures",
+      "Géotechnique",
+      "Matériaux en génie civil"
+    ],
+    "niveaux": {
+      "L1": [
+        "Mathématiques",
+        "Physique",
+        "Chimie",
+        "Communication"
+      ],
+      "L2": [
+        "Résistance des matériaux",
+        "Topographie",
+        "Hydraulique"
+      ]
+    }
+  },
+
+  {
+    "id": 4,
+    "domaine": "Mathématiques et Informatique",
+    "departement": "Informatique",
+    "specialites": [
+      "Systèmes d'information",
+      "Intelligence artificielle",
+      "Réseaux et sécurité"
+    ],
+    "niveaux": {
+      "L1": [
+        "Analyse 1",
+        "Algèbre 1",
+        "Algorithmique 1",
+        "Structure machine",
+        "Bureautique et Web",
+        "Anglais"
+      ],
+      "L2": [
+        "Base de données",
+        "Programmation orientée objet",
+        "Système d’exploitation",
+        "Réseaux"
+      ],
+      "L3": [
+        "Intelligence artificielle",
+        "Développement web",
+        "Cybersécurité",
+        "Cloud Computing"
+      ]
+    }
+  },
+
+  {
+    "id": 5,
+    "domaine": "Mathématiques et Informatique",
+    "departement": "Mathématiques",
+    "specialites": [
+      "Analyse",
+      "Probabilités et Statistique",
+      "Algèbre"
+    ],
+    "niveaux": {
+      "L1": [
+        "Analyse 1",
+        "Algèbre 1",
+        "Physique",
+        "Informatique"
+      ],
+      "L2": [
+        "Analyse numérique",
+        "Topologie",
+        "Probabilités"
+      ],
+      "L3": [
+        "Mesure et Intégration",
+        "Statistiques avancées",
+        "Calcul scientifique"
+      ]
+    }
+  },
+
+  {
+    "id": 6,
+    "domaine": "Sciences Médicales",
+    "departement": "Médecine",
+    "specialites": [
+      "Médecine générale",
+      "Spécialités cliniques"
+    ],
+    "niveaux": {
+      "L1": [
+        "Biologie cellulaire",
+        "Anatomie",
+        "Physiologie",
+        "Chimie"
+      ],
+      "L2": [
+        "Histologie",
+        "Immunologie",
+        "Microbiologie"
+      ]
+    }
+  },
+
+  {
+    "id": 7,
+    "domaine": "Sciences Médicales",
+    "departement": "Pharmacie",
+    "specialites": [
+      "Industrie pharmaceutique",
+      "Pratique officinale"
+    ],
+    "niveaux": {
+      "L1": [
+        "Biologie cellulaire",
+        "Biologie végétale",
+        "Chimie",
+        "Mathématiques"
+      ],
+      "L2": [
+        "Pharmacologie",
+        "Épidémiologie",
+        "Méthodologie"
+      ],
+      "L3": [
+        "Pharmacie chimique",
+        "Galénique",
+        "Chimie analytique"
+      ]
+    }
+  },
+
+  {
+    "id": 8,
+    "domaine": "Sciences Médicales",
+    "departement": "Chirurgie Dentaire",
+    "specialites": [
+      "Odontologie",
+      "Prothèse"
+    ],
+    "niveaux": {
+      "L1": [
+        "Anatomie",
+        "Histologie",
+        "Embryologie",
+        "Biophysique"
+      ],
+      "L2": [
+        "Anatomie dentaire",
+        "Biomatériaux",
+        "Immunologie"
+      ],
+      "L3": [
+        "Parodontologie",
+        "Odontologie conservatrice",
+        "Pathologie médicale"
+      ]
+    }
+  },
+
+  {
+    "id": 9,
+    "domaine": "Sciences de la Matière",
+    "departement": "Physique",
+    "specialites": [
+      "Nanophysique",
+      "Rayonnement",
+      "Physique théorique"
+    ],
+    "niveaux": {
+      "L1": [
+        "Physique 1",
+        "Mathématiques 1",
+        "Informatique",
+        "TP Physique"
+      ],
+      "L2": [
+        "Physique statistique",
+        "Spectroscopie",
+        "Semi-conducteurs"
+      ]
+    }
+  },
+
+  {
+    "id": 10,
+    "domaine": "Sciences de la Matière",
+    "departement": "Chimie",
+    "specialites": [
+      "Chimie organique",
+      "Chimie inorganique",
+      "Électrochimie"
+    ],
+    "niveaux": {
+      "L1": [
+        "Chimie 1",
+        "Mathématiques",
+        "Physique",
+        "TP Chimie"
+      ],
+      "L2": [
+        "Chimie analytique",
+        "Chimie organique",
+        "Thermodynamique chimique"
+      ]
+    }
+  },
+
+  {
+    "id": 11,
+    "domaine": "Sciences Économiques et Gestion",
+    "departement": "Sciences Économiques",
+    "specialites": [
+      "Économie internationale",
+      "Économie monétaire",
+      "Gestion des entreprises"
+    ],
+    "niveaux": {
+      "L1": [
+        "Microéconomie",
+        "Macroéconomie",
+        "Comptabilité générale",
+        "Statistiques"
+      ],
+      "L2": [
+        "Finance",
+        "Marketing",
+        "Management"
+      ]
+    }
+  },
+
+  {
+    "id": 12,
+    "domaine": "Sciences Économiques et Gestion",
+    "departement": "Sciences de Gestion",
+    "specialites": [
+      "Management RH",
+      "Management financier",
+      "Management stratégique"
+    ],
+    "niveaux": {
+      "L1": [
+        "Analyse mathématique",
+        "Algèbre linéaire",
+        "Informatique de gestion"
+      ],
+      "L2": [
+        "Gestion financière",
+        "Marketing",
+        "Fiscalité"
+      ]
+    }
+  },
+
+  {
+    "id": 13,
+    "domaine": "Lettres et Langues",
+    "departement": "Français",
+    "specialites": [
+      "Didactique",
+      "Sciences du langage",
+      "Littérature"
+    ],
+    "niveaux": {
+      "L1": [
+        "Grammaire",
+        "Littérature",
+        "Expression écrite",
+        "Phonétique"
+      ],
+      "L2": [
+        "Analyse du discours",
+        "Psychopédagogie",
+        "Linguistique"
+      ]
+    }
+  },
+
+  {
+    "id": 14,
+    "domaine": "Lettres et Langues",
+    "departement": "Anglais",
+    "specialites": [
+      "Linguistique",
+      "Civilisation",
+      "Traduction"
+    ],
+    "niveaux": {
+      "L1": [
+        "Grammar",
+        "Oral Expression",
+        "Written Expression",
+        "Phonetics"
+      ],
+      "L2": [
+        "Translation",
+        "Linguistics",
+        "British Civilization"
+      ]
+    }
+  },
+
+  {
+    "id": 15,
+    "domaine": "Sciences Humaines",
+    "departement": "Psychologie",
+    "specialites": [
+      "Psychologie clinique",
+      "Psychologie du travail",
+      "Psychologie de l’éducation"
+    ],
+    "niveaux": {
+      "L1": [
+        "Psychologie générale",
+        "Sociologie",
+        "Statistiques"
+      ],
+      "L2": [
+        "Psychologie du développement",
+        "Leadership",
+        "Ressources humaines"
+      ]
+    }
+  },
+
+  {
+    "id": 16,
+    "domaine": "Architecture et Urbanisme",
+    "departement": "Architecture",
+    "specialites": [
+      "Architecture",
+      "Urbanisme"
+    ],
+    "niveaux": {
+      "L1": [
+        "Atelier de projet",
+        "Histoire de l’architecture",
+        "Topographie"
+      ],
+      "L2": [
+        "CAO/DAO",
+        "Urbanisme",
+        "Construction"
+      ],
+      "L3": [
+        "BIM",
+        "Architecture durable",
+        "Aménagement urbain"
+      ]
+    }
+  },
+
+  {
+    "id": 17,
+    "domaine": "Sciences de la Terre",
+    "departement": "Géologie",
+    "specialites": [
+      "Hydrogéologie",
+      "Géochimie",
+      "Génie minier"
+    ],
+    "niveaux": {
+      "L1": [
+        "Géologie générale",
+        "Cartographie",
+        "Minéralogie"
+      ],
+      "L2": [
+        "Hydrogéologie",
+        "Télédétection",
+        "SIG"
+      ]
+    }
+  },
+
+  {
+    "id": 18,
+    "domaine": "Droit et Sciences Politiques",
+    "departement": "Droit",
+    "specialites": [
+      "Droit public",
+      "Droit privé",
+      "Relations internationales"
+    ],
+    "niveaux": {
+      "L1": [
+        "Introduction au droit",
+        "Droit constitutionnel",
+        "Sciences politiques"
+      ],
+      "L2": [
+        "Droit pénal",
+        "Droit administratif",
+        "Relations internationales"
+      ]
+    }
+  },
+
+  {
+    "id": 19,
+    "domaine": "STAPS",
+    "departement": "Sport",
+    "specialites": [
+      "Éducation physique",
+      "Entraînement sportif"
+    ],
+    "niveaux": {
+      "L1": [
+        "Anatomie",
+        "Physiologie",
+        "Motricité"
+      ],
+      "L2": [
+        "Préparation physique",
+        "Sociologie du sport",
+        "Entraînement sportif"
+      ]
+    }
+  }
+]
